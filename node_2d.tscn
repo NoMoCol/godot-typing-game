@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3 uid="uid://d0oeoerdam8ke"]
+
+[ext_resource type="Script" uid="uid://cvmh5lrrada35" path="res://script/TypingGame.gd" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_wtcfe")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="KeyboardContainer" type="VBoxContainer" parent="CanvasLayer"]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Row1" type="HBoxContainer" parent="CanvasLayer/KeyboardContainer"]
+layout_mode = 2
+
+[node name="Row2" type="HBoxContainer" parent="CanvasLayer/KeyboardContainer"]
+layout_mode = 2
+
+[node name="Row3" type="HBoxContainer" parent="CanvasLayer/KeyboardContainer"]
+layout_mode = 2
